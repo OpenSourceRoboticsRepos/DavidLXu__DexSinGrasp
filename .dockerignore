@@ -1,0 +1,6 @@
+Assets
+Logs
+.git
+**/__pycache__
+**/*.egg-info
+DexSinGrasp/dexgrasp/random_arrangements
